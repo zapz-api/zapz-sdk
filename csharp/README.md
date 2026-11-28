@@ -2,7 +2,7 @@
 
 Official .NET 8+ SDK for the [ZapZ](https://zapz.dev) WhatsApp API. No dependencies.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 ```bash
 dotnet add package ZapZ

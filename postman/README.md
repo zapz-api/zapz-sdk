@@ -7,4 +7,4 @@
 
 The collection is generated from `openapi.json`. Postman and Insomnia can also import the specification directly from `GET /v1/openapi.json`.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs

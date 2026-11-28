@@ -2,7 +2,7 @@
 
 Official Go 1.21+ SDK for the [ZapZ](https://zapz.dev) WhatsApp API. No dependencies.
 
-Documentation: https://zapz.dev/#/docs · API reference: https://pkg.go.dev/github.com/zapz-api/zapz-sdk/go
+Documentation: https://zapz.dev/docs · API reference: https://pkg.go.dev/github.com/zapz-api/zapz-sdk/go
 
 ```bash
 go get github.com/zapz-api/zapz-sdk/go

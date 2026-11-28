@@ -2,7 +2,7 @@
 
 MCP (Model Context Protocol) server for the [ZapZ](https://zapz.dev) WhatsApp API. It lets AI assistants (Claude, Cursor, ChatGPT and other MCP clients) send WhatsApp messages and manage instances, contacts, groups and webhooks.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 - 67 tools generated from `openapi.json` (`instances_list`, `messages_send_text`, `groups_update_participants`…), with a JSON Schema for the parameters and annotations (`readOnlyHint`, `destructiveHint`) so the client asks for confirmation before anything that changes or deletes data.
 - A `clientMessageId` is generated for each send: repeating a call never sends the message twice.

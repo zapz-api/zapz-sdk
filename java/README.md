@@ -2,7 +2,7 @@
 
 Official Java 17+ SDK for the [ZapZ](https://zapz.dev) WhatsApp API. No dependencies (uses `java.net.http`).
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 ```xml
 <dependency>

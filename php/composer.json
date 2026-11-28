@@ -23,6 +23,6 @@
     "support": {
         "issues": "https://github.com/zapz-api/zapz-sdk/issues",
         "source": "https://github.com/zapz-api/zapz-php",
-        "docs": "https://zapz.dev/#/docs"
+        "docs": "https://zapz.dev/docs"
     }
 }

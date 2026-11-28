@@ -2,7 +2,7 @@
 
 Official Ruby 3.0+ SDK for the [ZapZ](https://zapz.dev) WhatsApp API. Standard library only.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 ```bash
 gem install zapz
