@@ -1,6 +1,6 @@
 # ZapZ SDKs
 
-Official SDKs for the [ZapZ](https://zapz.dev) WhatsApp API. Documentation: https://zapz.dev/#/docs
+Official SDKs for the [ZapZ](https://zapz.dev) WhatsApp API. Documentation: https://zapz.dev/docs
 
 | Language | Folder | Package |
 |---|---|---|

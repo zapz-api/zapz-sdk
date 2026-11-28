@@ -3,7 +3,7 @@
   "name": "io.github.zapz-api/zapz-mcp",
   "title": "ZapZ WhatsApp API",
   "description": "Send WhatsApp messages and manage instances, contacts, groups and webhooks with ZapZ.",
-  "websiteUrl": "https://zapz.dev/#/docs",
+  "websiteUrl": "https://zapz.dev/docs",
   "repository": {
     "url": "https://github.com/zapz-api/zapz-sdk",
     "source": "github",

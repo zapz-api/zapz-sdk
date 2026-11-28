@@ -2,7 +2,7 @@
 
 Official PHP 8.1+ SDK for the [ZapZ](https://zapz.dev) WhatsApp API. Needs only `ext-curl`.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 ```bash
 composer require zapz/sdk

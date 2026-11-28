@@ -2,7 +2,7 @@
 
 n8n nodes for the [ZapZ](https://zapz.dev) WhatsApp API.
 
-Documentation: https://zapz.dev/#/docs
+Documentation: https://zapz.dev/docs
 
 - **ZapZ**: every API operation (instances, messages, contacts, groups, webhooks, sandbox). The body of each operation comes filled in with an example; the `clientMessageId` is generated automatically on sends.
 - **ZapZ Trigger**: starts the workflow on WhatsApp events (`new_message`, `message_read`, `disconnected`…). When activated, it creates the webhook on ZapZ with its own secret and checks the signature of each delivery; when deactivated, it removes the webhook.
